@@ -1,0 +1,311 @@
+<!doctype html>
+<html lang="ka">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Ჩემი აკადემია — მთავარი</title>
+  <meta name="description" content="Ჩემი აკადემია — თანამედროვე კურსები ტექნოლოგიებსა და ბიზნესში. დაეუფლე პრაქტიკულ უნარებს სწრაფად და ეფექტურად." />
+  <meta property="og:title" content="Ჩემი აკადემია" />
+  <meta property="og:description" content="თანამედროვე კურსები ტექნოლოგიებსა და ბიზნესში." />
+  <meta property="og:type" content="website" />
+  <meta property="og:image" content="https://dummyimage.com/1200x630/111827/ffffff&text=Academy" />
+  <meta name="theme-color" content="#111827" />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='0.9em' font-size='90'>🎓</text></svg>">
+  <style>
+    :root{--bg:#0b1220;--card:#121a2b;--muted:#9aa4b2;--text:#e5e7eb;--brand:#60a5fa;--accent:#22d3ee;--ring:#3b82f6}
+    *{box-sizing:border-box}
+    html,body{margin:0;height:100%;scroll-behavior:smooth}
+    body{font-family:ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Noto Sans, Ubuntu, Cantarell, Helvetica Neue, Arial, "Apple Color Emoji","Segoe UI Emoji";color:var(--text);background:radial-gradient(1000px 600px at 10% -10%, #1f2a44 0, transparent 60%),radial-gradient(800px 500px at 90% -20%, #0d253e 0, transparent 55%),var(--bg);line-height:1.6}
+    a{color:var(--brand);text-decoration:none}
+    a:hover{opacity:.9}
+    .container{max-width:1100px;margin:0 auto;padding:0 16px}
+    header{position:sticky;top:0;background:rgba(11,18,32,.75);backdrop-filter:saturate(1.2) blur(6px);border-bottom:1px solid rgba(255,255,255,.06);z-index:30}
+    nav{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:14px 0}
+    .logo{display:flex;align-items:center;gap:10px;font-weight:700;letter-spacing:.2px}
+    .logo-badge{display:grid;place-items:center;width:36px;height:36px;border-radius:10px;background:linear-gradient(135deg,var(--brand),var(--accent));box-shadow:0 6px 20px rgba(96,165,250,.35)}
+    .logo-badge span{font-size:20px}
+    .nav-links{display:flex;gap:18px;align-items:center}
+    .nav-links a{color:var(--text);opacity:.85}
+    .btn{display:inline-flex;align-items:center;gap:8px;padding:10px 14px;border-radius:12px;border:1px solid rgba(255,255,255,.1);background:linear-gradient(180deg,rgba(255,255,255,.06),rgba(255,255,255,.02));color:var(--text)}
+    .btn-primary{border-color:transparent;background:linear-gradient(135deg,var(--brand),var(--accent));color:#041018;font-weight:700}
+    .mobile-toggle{display:none;border:1px solid rgba(255,255,255,.1);background:transparent;color:var(--text);padding:8px 10px;border-radius:10px}
+    @media (max-width: 820px){
+      .nav-links{display:none}
+      .mobile-toggle{display:block}
+      .mobile-menu{display:none;grid-template-columns:1fr;gap:10px;padding:10px 0;border-top:1px solid rgba(255,255,255,.06)}
+      .mobile-menu a, .mobile-menu .btn{width:100%;justify-content:center}
+      .mobile-menu.open{display:grid}
+    }
+
+    .hero{padding:70px 0 40px;border-bottom:1px solid rgba(255,255,255,.06)}
+    .hero-grid{display:grid;grid-template-columns:1.2fr .8fr;gap:26px;align-items:center}
+    .hero h1{font-size:44px;line-height:1.15;margin:0 0 14px}
+    .muted{color:var(--muted)}
+    .kpis{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:26px}
+    .kpi{background:linear-gradient(180deg,rgba(255,255,255,.06),rgba(255,255,255,.02));border:1px solid rgba(255,255,255,.06);border-radius:16px;padding:16px}
+    .kpi h3{margin:0;font-size:28px}
+    .glass{background:linear-gradient(180deg,rgba(255,255,255,.06),rgba(255,255,255,.02));border:1px solid rgba(255,255,255,.06);border-radius:16px}
+    .hero-card{padding:16px}
+    .grid{display:grid;gap:16px}
+    .grid.cols-3{grid-template-columns:repeat(3,minmax(0,1fr))}
+    .grid.cols-2{grid-template-columns:repeat(2,minmax(0,1fr))}
+    @media (max-width: 920px){.hero-grid{grid-template-columns:1fr}.grid.cols-3{grid-template-columns:1fr}.grid.cols-2{grid-template-columns:1fr}}
+
+    section{padding:48px 0}
+    h2{font-size:28px;margin:0 0 16px}
+    .card{padding:16px}
+    .pill{display:inline-block;border:1px solid rgba(255,255,255,.15);border-radius:999px;padding:6px 10px;font-size:12px;color:var(--muted)}
+    .list{display:grid;gap:6px;padding-left:18px}
+    .list li{margin:0}
+    .footer{padding:28px 0;border-top:1px solid rgba(255,255,255,.06);color:var(--muted)}
+    .badge{font-size:12px;padding:4px 8px;border:1px solid rgba(255,255,255,.15);border-radius:999px;color:var(--text)}
+    .cta{display:flex;gap:12px;flex-wrap:wrap}
+    .table{width:100%;border-collapse:collapse}
+    .table th,.table td{border-bottom:1px dashed rgba(255,255,255,.12);padding:10px;text-align:left}
+    .table th{color:var(--muted);font-weight:600}
+    .instructors{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+    .avatar{width:56px;height:56px;border-radius:14px;background:#1f2a44;display:grid;place-items:center;font-weight:700}
+    @media (max-width: 900px){.instructors{grid-template-columns:1fr}}
+    .contact-box{display:grid;gap:14px}
+    .input{width:100%;padding:12px 14px;border-radius:12px;border:1px solid rgba(255,255,255,.12);background:#0d1527;color:var(--text)}
+    .input:focus{outline:2px solid var(--ring);outline-offset:2px}
+    .note{font-size:12px;color:var(--muted)}
+    .tiny{font-size:12px}
+  </style>
+  <script>
+    function toggleMenu(){document.getElementById('mobile-menu').classList.toggle('open')}
+    function sendMail(ev){ev.preventDefault();const name=document.getElementById('name').value;const email=document.getElementById('email').value;const msg=document.getElementById('msg').value;const subject=encodeURIComponent('ვინტერესდები კურსით — '+name);const body=encodeURIComponent('სახელი: '+name+'%0Aელფოსტა: '+email+'%0A%0Aწერილი:%0A'+msg);window.location.href=`mailto:info@academy.example?subject=${subject}&body=${body}`}
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Organization",
+    "name": "ჩემი აკადემია",
+    "url": "https://yourusername.github.io/academy-site/",
+    "sameAs": [],
+    "logo": "https://dummyimage.com/240x240/111827/ffffff&text=%F0%9F%8E%93"
+  }
+  </script>
+</head>
+<body>
+  <header>
+    <div class="container">
+      <nav>
+        <a class="logo" href="#">
+          <span class="logo-badge"><span>🎓</span></span>
+          <span>ჩემი აკადემია</span>
+        </a>
+        <div class="nav-links">
+          <a href="#about">ჩვენ შესახებ</a>
+          <a href="#programs">კურსები</a>
+          <a href="#schedule">გრაფიკი</a>
+          <a href="#instructors">მასწავლებლები</a>
+          <a href="#contact" class="btn">კონტაქტი</a>
+          <a href="#apply" class="btn btn-primary">რეგისტრაცია</a>
+        </div>
+        <button class="mobile-toggle" onclick="toggleMenu()">მენიუ</button>
+      </nav>
+      <div id="mobile-menu" class="mobile-menu container">
+        <a href="#about">ჩვენ შესახებ</a>
+        <a href="#programs">კურსები</a>
+        <a href="#schedule">გრაფიკი</a>
+        <a href="#instructors">მასწავლებლები</a>
+        <a href="#contact" class="btn">კონტაქტი</a>
+        <a href="#apply" class="btn btn-primary">რეგისტრაცია</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <span class="pill">ახალი ნაკადი გაიხსნება — ნოემბერი</span>
+          <h1>ისწავლე თანამედროვე უნარები — სწრაფად, პრაქტიკულად და შედეგზე ორიენტირებულად</h1>
+          <p class="muted">პრაქტიკული ვორქშოპებით, მენტორინგითა და რეალური პროექტებით გავზრდით შენს პორტფოლიოს. Აირჩიე ბლოკი: AI, ვებ-დეველოპმენტი, მონაცემთა ანალიტიკა, პროექტის მენეჯმენტი.</p>
+          <div class="cta" id="apply">
+            <a href="#contact" class="btn btn-primary">მივიღებ მონაწილეობას</a>
+            <a href="#programs" class="btn">ვხედავ კურიკულუმს</a>
+          </div>
+          <div class="kpis">
+            <div class="kpi"><h3>500+ </h3><div class="muted tiny">კურსდამთავრებული</div></div>
+            <div class="kpi"><h3>15 </h3><div class="muted tiny">აქტიური მენტორი</div></div>
+            <div class="kpi"><h3>92% </h3><div class="muted tiny">კმაყოფილი სტუდენტი</div></div>
+          </div>
+        </div>
+        <div class="glass hero-card">
+          <div class="grid cols-2">
+            <div>
+              <div class="badge">AI საფუძვლები</div>
+              <h3 style="margin-top:8px;margin-bottom:8px">3-კვირიანი ბუთქემპი</h3>
+              <p class="muted tiny">გენერატიული AI, პრომპტინგი, ავტომაციები, ეთიკა.</p>
+            </div>
+            <div>
+              <div class="badge">Web Dev</div>
+              <h3 style="margin-top:8px;margin-bottom:8px">HTML / CSS / JS</h3>
+              <p class="muted tiny">საიტები ნულიდან — GitHub Pages-ით გამოქვეყნებით.</p>
+            </div>
+            <div>
+              <div class="badge">Data</div>
+              <h3 style="margin-top:8px;margin-bottom:8px">Data 101</h3>
+              <p class="muted tiny">Excel → Python → ვიზუალიზაციები.</p>
+            </div>
+            <div>
+              <div class="badge">PM</div>
+              <h3 style="margin-top:8px;margin-bottom:8px">Agile საფუძვლები</h3>
+              <p class="muted tiny">Scrum, Kanban, რეალური кейსები.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="about">
+      <div class="container">
+        <h2>ჩვენ შესახებ</h2>
+        <p class="muted">ჩვენი მისიაა ხელმისაწვდომი განათლება ყველა ასაკისთვის. ვასწავლით მცირე ჯგუფებში, რომ თითოეულ სტუდენტს ჰქონდეს ყურადღება და მხარდაჭერა.</p>
+        <div class="grid cols-3">
+          <div class="card glass">
+            <strong>პროექტზე დაფუძნებული სწავლა</strong>
+            <ul class="list">
+              <li>Რეალური ბრიფები</li>
+              <li>კოდ რევიუები</li>
+              <li>პორტფოლიოს გაძლიერება</li>
+            </ul>
+          </div>
+          <div class="card glass">
+            <strong>ჰიბრიდული ფორმატი</strong>
+            <ul class="list">
+              <li>ონლაინ ლექციები</li>
+              <li>ოფლაინ შეხვედრები</li>
+              <li>რეკორდინგები და მასალები</li>
+            </ul>
+          </div>
+          <div class="card glass">
+            <strong>კარიერული მხარდაჭერა</strong>
+            <ul class="list">
+              <li>CV/LinkedIn ვორქშოპი</li>
+              <li>Mock ინტერვიუ</li>
+              <li>რეკომენდაციები პარტნიორებთან</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="programs">
+      <div class="container">
+        <h2>კურსები</h2>
+        <table class="table">
+          <thead>
+            <tr><th>კურსი</th><th>ხანგრძლივობა</th><th>ფორმატი</th><th>ფასი</th><th></th></tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>AI საფუძვლები დამწყებთათვის</td>
+              <td>3 კვირა • 9 სთ</td>
+              <td>ონლაინ • ცოცხალი</td>
+              <td>€149</td>
+              <td><a class="btn tiny" href="#contact">დაინტერესდი</a></td>
+            </tr>
+            <tr>
+              <td>ვებ-დეველოპმენტი ნულიდან</td>
+              <td>4 კვირა • 12 სთ</td>
+              <td>ჰიბრიდული</td>
+              <td>€199</td>
+              <td><a class="btn tiny" href="#contact">დაინტერესდი</a></td>
+            </tr>
+            <tr>
+              <td>მონაცემთა ანალიტიკა 101</td>
+              <td>3 კვირა • 9 სთ</td>
+              <td>ონლაინ</td>
+              <td>€169</td>
+              <td><a class="btn tiny" href="#contact">დაინტერესდი</a></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section id="schedule">
+      <div class="container">
+        <h2>გრაფიკი</h2>
+        <p class="muted">შემდეგი ნაკადი იწყება <strong>ნოემბერი 12</strong>-დან. დეტალური განრიგი ელფოსტაზე მოგივა რეგისტრაციის შემდეგ.</p>
+      </div>
+    </section>
+
+    <section id="instructors">
+      <div class="container">
+        <h2>მასწავლებლები</h2>
+        <div class="instructors">
+          <div class="card glass">
+            <div style="display:flex; gap:12px; align-items:center">
+              <div class="avatar">IK</div>
+              <div>
+                <strong>ივა კაციტაძე</strong>
+                <div class="muted tiny">AI / ბიზნეს-ავტომაცია</div>
+              </div>
+            </div>
+            <p class="muted" style="margin-top:10px">სტარტაპერი და მენტორი. გენერატიული AI-ს პრაქტიკული გამოყენებები ბიზნესში.</p>
+          </div>
+          <div class="card glass">
+            <div style="display:flex; gap:12px; align-items:center">
+              <div class="avatar">AN</div>
+              <div>
+                <strong>ანა ნ.</strong>
+                <div class="muted tiny">ვებ-დეველოპმენტი</div>
+              </div>
+            </div>
+            <p class="muted" style="margin-top:10px">ფრონტენდ დეველოპერი — UX-ზე ორიენტირებული სწავლებით.</p>
+          </div>
+          <div class="card glass">
+            <div style="display:flex; gap:12px; align-items:center">
+              <div class="avatar">DM</div>
+              <div>
+                <strong>დავით მ.</strong>
+                <div class="muted tiny">მონაცემთა ანალიტიკა</div>
+              </div>
+            </div>
+            <p class="muted" style="margin-top:10px">BI ინსტრუმენტები, მონაცემთა ვიზუალიზაციები და პრაქტიკული ქეისები.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact">
+      <div class="container">
+        <h2>კონტაქტი</h2>
+        <div class="grid cols-2">
+          <form class="card glass contact-box" onsubmit="sendMail(event)">
+            <input class="input" id="name" placeholder="სახელი და გვარი" required>
+            <input class="input" id="email" type="email" placeholder="ელფოსტა" required>
+            <textarea class="input" id="msg" rows="5" placeholder="მომწერე რომელი კურსი გაინტერესებს"></textarea>
+            <button class="btn btn-primary" type="submit">გაგზავნა</button>
+            <div class="note">ფორმა გახსნის ელფოსტის კლიენტს (<code>mailto:</code>). თუ გინდა გუგლ ფორმაზე გადაყვანა — ჩაანაცვლე ღილაკის ბმული Google Forms-ის ლინკით.</div>
+          </form>
+          <div class="card glass">
+            <p><strong>ელფოსტა:</strong> <a href="mailto:info@academy.example">info@academy.example</a></p>
+            <p><strong>ტელ:</strong> +49 000 0000000</p>
+            <p><strong>მისამართი:</strong> Birkenfeld, DE</p>
+            <p class="muted tiny">სოციალური ბმულები დაამატე აქ 👇</p>
+            <div class="cta">
+              <a class="btn" href="#">Facebook</a>
+              <a class="btn" href="#">Instagram</a>
+              <a class="btn" href="#">LinkedIn</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container" style="display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap">
+      <div>© <span id="year"></span> ჩემი აკადემია</div>
+      <div class="tiny">შექმნილია GitHub Pages-ზე</div>
+    </div>
+  </footer>
+
+  <script>document.getElementById('year').textContent=new Date().getFullYear()</script>
+</body>
+</html>
